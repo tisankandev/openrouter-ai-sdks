@@ -1,4 +1,23 @@
+<div align="center">
+
 # openrouter-ai-sdks
+
+**One typed Node.js client for Claude, GPT, Gemini and 300+ models through OpenRouter.**
+
+[![npm version](https://img.shields.io/npm/v/openrouter-ai-sdks?style=flat-square&color=cb3837&logo=npm&logoColor=white)](https://www.npmjs.com/package/openrouter-ai-sdks)
+[![downloads](https://img.shields.io/npm/dm/openrouter-ai-sdks?style=flat-square&color=cb3837&label=downloads%2Fmonth)](https://www.npmjs.com/package/openrouter-ai-sdks)
+[![install size](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fpackagephobia.com%2Fv2%2Fapi.json%3Fp%3Dopenrouter-ai-sdks&query=%24.install.pretty&label=install%20size&style=flat-square&color=blue)](https://packagephobia.com/result?p=openrouter-ai-sdks)
+[![license](https://img.shields.io/npm/l/openrouter-ai-sdks?style=flat-square&color=blue)](LICENSE)
+[![node](https://img.shields.io/node/v/openrouter-ai-sdks?style=flat-square&color=339933&logo=node.js&logoColor=white)](https://nodejs.org)
+[![CI](https://img.shields.io/github/actions/workflow/status/Tisankan-dev/openrouter-ai-sdks/ci.yml?branch=main&style=flat-square&logo=github&label=ci)](https://github.com/Tisankan-dev/openrouter-ai-sdks/actions)
+[![last commit](https://img.shields.io/github/last-commit/Tisankan-dev/openrouter-ai-sdks?style=flat-square&logo=github&color=orange)](https://github.com/Tisankan-dev/openrouter-ai-sdks/commits/main)
+[![issues](https://img.shields.io/github/issues/Tisankan-dev/openrouter-ai-sdks?style=flat-square&logo=github)](https://github.com/Tisankan-dev/openrouter-ai-sdks/issues)
+[![good first issues](https://img.shields.io/github/issues/Tisankan-dev/openrouter-ai-sdks/good%20first%20issue?style=flat-square&color=7057ff&label=good%20first%20issues)](https://github.com/Tisankan-dev/openrouter-ai-sdks/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22)
+[![PRs welcome](https://img.shields.io/badge/PRs-welcome-brightgreen?style=flat-square&logo=github)](https://github.com/Tisankan-dev/openrouter-ai-sdks/issues)
+
+</div>
+
+---
 
 A small Node.js client for [OpenRouter](https://openrouter.ai), the API that gives you one HTTP interface to hundreds of chat models (OpenAI, Anthropic, Google, Meta, and more) instead of a different SDK and a different bill for each one.
 
