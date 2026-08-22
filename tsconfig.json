@@ -2,19 +2,16 @@
   "compilerOptions": {
     "module": "esnext",
     "target": "esnext",
-    "moduleResolution": "node",
+    "moduleResolution": "bundler",
     "strict": true,
     "esModuleInterop": true,
     "skipLibCheck": true,
     "forceConsistentCasingInFileNames": true,
+    "declaration": true,
+    "rootDir": "src",
     "outDir": "dist",
-    "types": ["node", "jest"] // Add jest types for testing framework
+    "types": ["node", "jest"]
   },
-  "include": [
-    "src/**/*.ts",
-    "__tests__/**/*.ts" // Include the test files in the build process
-  ],
-  "exclude": [
-    "node_modules"
-  ]
+  "include": ["src/index.ts"],
+  "exclude": ["node_modules", "dist", "__tests__"]
 }
